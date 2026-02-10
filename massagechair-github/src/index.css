@@ -1,0 +1,173 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Original Medical-Tech Theme */
+:root {
+  --background: 220 15% 8%;
+  --foreground: 0 0% 95%;
+  --card: 220 15% 10%;
+  --card-foreground: 0 0% 95%;
+  --popover: 220 15% 10%;
+  --popover-foreground: 0 0% 95%;
+  --primary: 170 80% 45%;
+  --primary-foreground: 220 15% 8%;
+  --secondary: 220 15% 15%;
+  --secondary-foreground: 0 0% 95%;
+  --muted: 220 15% 18%;
+  --muted-foreground: 220 10% 55%;
+  --accent: 170 80% 45%;
+  --accent-foreground: 220 15% 8%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 220 15% 18%;
+  --input: 220 15% 18%;
+  --ring: 170 80% 45%;
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-[#0d1117] text-gray-100 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Medical Tech Gradient */
+.medical-gradient {
+  background: linear-gradient(135deg, #0d1117 0%, #161b22 50%, #0d1117 100%);
+}
+
+/* Teal Accent */
+.teal-accent {
+  color: #2dd4bf;
+}
+
+.teal-bg {
+  background-color: #2dd4bf;
+}
+
+/* Glass Card */
+.glass-card {
+  @apply rounded-xl p-6;
+  background: rgba(22, 27, 34, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(45, 212, 191, 0.1);
+}
+
+.glass-card:hover {
+  border-color: rgba(45, 212, 191, 0.3);
+}
+
+/* Button Styles */
+.btn-primary {
+  @apply px-6 py-3 rounded-lg font-medium transition-all duration-300;
+  background: linear-gradient(135deg, #2dd4bf 0%, #14b8a6 100%);
+  color: #0d1117;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(45, 212, 191, 0.3);
+}
+
+.btn-secondary {
+  @apply px-6 py-3 rounded-lg font-medium border border-gray-600 text-gray-300 transition-all duration-300;
+}
+
+.btn-secondary:hover {
+  border-color: #2dd4bf;
+  color: #2dd4bf;
+}
+
+/* Section Divider */
+.section-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(45, 212, 191, 0.3) 50%,
+    transparent 100%
+  );
+}
+
+/* Navigation */
+.nav-medical {
+  @apply fixed top-0 left-0 right-0 z-50 transition-all duration-300;
+  background: transparent;
+}
+
+.nav-medical.scrolled {
+  background: rgba(13, 17, 23, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(45, 212, 191, 0.1);
+}
+
+/* Quiz Option Card */
+.quiz-option {
+  @apply p-4 rounded-lg border border-gray-700 cursor-pointer transition-all duration-300;
+  background: rgba(22, 27, 34, 0.6);
+}
+
+.quiz-option:hover {
+  border-color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.05);
+}
+
+.quiz-option.selected {
+  border-color: #2dd4bf;
+  background: rgba(45, 212, 191, 0.1);
+}
+
+/* Product Card */
+.product-card {
+  @apply rounded-xl overflow-hidden transition-all duration-300;
+  background: rgba(22, 27, 34, 0.8);
+  border: 1px solid rgba(45, 212, 191, 0.1);
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(45, 212, 191, 0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Feature Badge */
+.feature-badge {
+  @apply px-3 py-1 text-xs rounded-full;
+  background: rgba(45, 212, 191, 0.1);
+  color: #2dd4bf;
+  border: 1px solid rgba(45, 212, 191, 0.2);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2dd4bf;
+  border-radius: 4px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.6s ease-out forwards;
+}
